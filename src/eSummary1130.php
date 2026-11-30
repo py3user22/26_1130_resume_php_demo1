@@ -71,9 +71,16 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
 
     <p class="par9">&emsp;<i>Summary:</i>&emsp;&emsp; </p>
     <p class="par8"> </p>
-    <p class="par7"> </p>    
-
+    <p class="par7"> </p>
     
+    <p class="par7"> 
+        IT professional with experience supporting systems, hardware, and technical environments, <br>
+        complemented by ongoing training in COBOL, JCL, and IBM mainframe technologies. <br>
+        Skilled in troubleshooting, process improvement, and technology implementation. <br>
+        Known for strong analytical thinking, adaptability, and the ability to learn complex technical platforms quickly.
+    </p>
+
+
 
 </body>
 </html>
