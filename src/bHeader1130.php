@@ -56,6 +56,8 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
 
         .span1 {    color: blueviolet; background-color: lightcyan; width: fit-content;}
 
+        .span2 {    color: darkblue; }
+
         .par2 {    
             text-align: right;
             color: green;
@@ -138,9 +140,9 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
     <p class="par8"> </p>
     <p class="par7"> </p>
     <p class="par7"> 
-
+        <span class="span2">
         &emsp;&emsp;<i>Cybersecurity</i>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-        <i>IT Support:</i>&emsp;&emsp; <br>
+        <i>IT Support:</i>&emsp;&emsp; </span><br>
 
         &emsp;COMPTIA Security +&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   <br>
         
@@ -160,10 +162,11 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
         
         &emsp;Juniper Networks Security Fundamentals &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;    <br>
         
-        &emsp;Palo Alto Networks Cybersecurity  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;    <br><br>
-        
+        &emsp;Palo Alto Networks Cybersecurity  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;    <br><br><br>
+     
+        <span class="span2">
         &emsp;&emsp;<i>AI | Cloud Computing:</i>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
-        <i>Programming:</i>&emsp;&emsp; <br>
+        <i>Programming:</i>&emsp;&emsp; </span> <br>
         &emsp; Cisco SPCNI v1&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 
         - Meta Web Development Fundamentals        
         <br>
