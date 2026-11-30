@@ -21,8 +21,13 @@
 h2 {    
     text-align: center;
     color: blue;
-    margin: 8px 15px 2px 15px;
+    margin: 0 auto;
     padding: 3px;
+    font-size: 25px;
+    width: fit-content;
+    background-color: aquamarine;
 }
 
-.span1 {    color: blueviolet;}
+.span1 {    color: blueviolet;
+    background-color: lightcyan;
+}
