@@ -1,6 +1,10 @@
-.div1 {    border: 1px solid darkblue; width: fit-content;  }
+.div1 {    
+        margin-bottom: 0; padding-bottom: 0;
+      }
 
-.div2 {    border: 1px solid darkgreen; width: fit-content;  }
+.div2 {    
+        margin-top: 0; padding-top: 0;
+      }
 
 .par1 {    color: darkblue;}
 
@@ -10,3 +14,11 @@
 
 .par4 {    text-align: right;}
 
+h2 {    
+    text-align: center;
+    text-decoration: underline;
+    color: blue;
+    padding: 3px;
+}
+
+.span1 {    color: blueviolet;}
