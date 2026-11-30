@@ -26,6 +26,10 @@
     <p class="par2">  </p>
 
     <p class="par3">  </p>
+
+    <?php include 'dWorkHistory1130.php' ?> <br> <br>
+
+    <?php include 'cCerts1130.php' ?>
     
 </body>
 </html>
