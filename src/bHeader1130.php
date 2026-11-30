@@ -34,11 +34,12 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
 
         .par9 {    
             border: 2px solid blue; 
-            width: 25%; 
-            justify-content: right;
-            text-align: right; 
+            width: fit-content; 
+            justify-content: center;
+            text-align: center; 
             display: flex;
             margin: 0;
+            padding: 0 15px 0 5px;
         }
 
         .par8 {    
@@ -115,14 +116,30 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
 
 
 
-    <p class="par9"> </p>
+    <p class="par9">&emsp;<i>Summary:</i>&emsp;&emsp; </p>
     <p class="par8"> </p>
     <p class="par7"> </p>    
 
+    <br><br>
+
+    <p class="par9">&emsp;<i>Work History:</i>&emsp; </p>
+    <p class="par8"> </p>
+    <p class="par7"> </p>       
+
+    <br><br>
+
+    <p class="par9">&emsp;<i>Education:</i>&emsp;&emsp; </p>
+    <p class="par8"> </p>
+    <p class="par7"> </p>   
+
+    <br><br>
+
+    <p class="par9">&emsp;<i>Certifications</i>&emsp; </p>
+    <p class="par8"> </p>
+    <p class="par7"> </p>       
 
 
-
-
-
+    <br><br><br><br>
+    <sup><i><u>Author:</u></i></sup> <?= $logo1; echo $logo2; ?>
 </body>
 </html>
