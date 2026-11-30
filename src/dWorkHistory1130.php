@@ -83,31 +83,47 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
         <span class="span3">Robert & Half Staffing Agency</span>&emsp; Current &rarr; 2024' <br>  
         &emsp;&boxvr; <i>Title:</i> Site Technician &rarr; Voting booth<br>
         &emsp;&boxur; <i>Description:</i>  <br>
-        &emsp;&emsp;&emsp;&boxur; Duties include..    <br>
-        
+        &emsp;&emsp;&emsp;&boxur; Duties include setup of the voting machine booths to the main server in the network,    <br>
+        &emsp;&emsp;&emsp;&emsp;Staying on site during the voting period from 530am until closing procedures after 7pm, <br>
+        &emsp;&emsp;&emsp;&emsp;help the on-site management with closing procedures and shipping of equipment once finished. <br>
+        &emsp;&emsp;&emsp;&emsp;Achievements include witnessing 1000+ voters in a single day of voting.
+
+
         <br><br>
         <span class="span3">Remetronix</span>&emsp; 2019 &rarr; 2017     <br> 
         &emsp;&boxvr; <i>Title:</i> Installation Technician &rarr; Medical Equipment<br>
         &emsp;&boxur; <i>Description:</i>  <br>
-        &emsp;&emsp;&emsp;&boxur; Duties include..    <br>        
-        
+        &emsp;&emsp;&emsp;&boxur; Duties include traveling across the USA to hospitals, laboratories, and small businesses, <br>        
+        &emsp;&emsp;&emsp;&emsp;Machine installation procedures, including shipping recieving, unboxing on location, and complete setup, <br> 
+        &emsp;&emsp;&emsp;&emsp;100% travel, fly out on Sunday afternoon, fly back on Friday evening non-stop for couple year. <br>
+        &emsp;&emsp;&emsp;&emsp;Achievements include helping install at the time, the worlds biggest MRI having a 7-ton magnet.  
+
         <br><br>
         <span class="span3">AT&T</span>&emsp; 2016 &rarr; 2013      <br> 
         &emsp;&boxvr; <i>Title:</i> Installation Technician &rarr; Network | Internet<br>
         &emsp;&boxur; <i>Description:</i>  <br>
-        &emsp;&emsp;&emsp;&boxur; Duties include..    <br>        
-        
+        &emsp;&emsp;&emsp;&boxur; Duties include customer service training of equipment and services rendered.    <br>        
+        &emsp;&emsp;&emsp;&emsp;Networking connection from the telephone pole to the router inside the residence, <br>
+        &emsp;&emsp;&emsp;&emsp;Use of coaxial cables and Cat5e cables to create and repair networks. <br>
+        &emsp;&emsp;&emsp;&emsp;Achievements include getting into the top 15% of all technicians from metrics ratings scoring.
+
+
         <br><br>
         <span class="span3">US Army</span>&emsp; 2010 &rarr; 2007      <br> 
         &emsp;&boxvr; <i>Title:</i> Mechanic &rarr; 91B designation<br>
         &emsp;&boxur; <i>Description:</i>  <br>
-        &emsp;&emsp;&emsp;&boxur; Location: Fort Stewart, Georgia.   <br>        
+        &emsp;&emsp;&emsp;&boxvr; Location: Fort Stewart, Georgia.   <br>        
+        &emsp;&emsp;&emsp;&boxur; Duties include preventitive maintenance and repair on wheeled vehicles in the duty station. <br> 
+        &emsp;&emsp;&emsp;&emsp;Transport of personnel and weaponary to assigned locations and events.         
         
         <br><br>
         <span class="span3">US Navy</span>&emsp; 2006 &rarr; 2002       <br> 
         &emsp;&boxvr; <i>Title:</i> Payroll Specialist &rarr; PS3 designation<br>
         &emsp;&boxur; <i>Description:</i>  <br>
-        &emsp;&emsp;&emsp;&boxur; Location: Oahu, Hawaii.     <br>        
+        &emsp;&emsp;&emsp;&boxvr; Location: Oahu, Hawaii.     <br>
+        &emsp;&emsp;&emsp;&boxur; Duties include payroll and travel processing for 350 sailors onboard the USS Russell (DDG59).<br>            
+        &emsp;&emsp;&emsp;&emsp; Assistant treasurer duties including physical tape backup procedures, bank deposits, quarterly audits.
+        
         <br><br>
 
 
