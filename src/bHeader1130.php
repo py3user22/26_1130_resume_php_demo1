@@ -107,11 +107,5 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
         https://www.patreon.com/c/u83760510 &emsp;
     </p>
 
-
-
-    <p class="par9">&emsp;<i>Summary:</i>&emsp;&emsp; </p>
-    <p class="par8"> </p>
-    <p class="par7"> </p>    
-
 </body>
 </html>

@@ -16,16 +16,7 @@
 
     <?php include 'bHeader1130.php' ?>
 
-    <div class="div1"> </div>
-    
-    <div class="div2"> </div>
-
-
-    <p class="par1">  </p>
-
-    <p class="par2">  </p>
-
-    <p class="par3">  </p>
+    <?php include 'eSummary1130.php' ?>   <br> <br>
 
     <?php include 'dWorkHistory1130.php' ?> <br> <br>
 
