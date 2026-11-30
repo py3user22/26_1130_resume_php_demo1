@@ -28,7 +28,7 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
         .par1 {    
             color: darkblue;
             text-align: right;
-            margin-right: 15%;
+            margin-right: 3%;
 
         }
 
@@ -94,6 +94,14 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
         713-965-4630&emsp;
     </p>
 
+    <p class="par1"> 
+        <span class="span1">
+        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;    
+        <i><u>Email:</u></i>&emsp;<br></span>
+        https://www.jesusg31.2013@gmail.com &emsp;<br>
+        https://www.linkedin.com/in/jesus-gomez-806332119/ &emsp;
+    </p>
+
     <p class="par1">
         <span class="span1">
             &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
@@ -105,13 +113,7 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
         https://www.patreon.com/c/u83760510 &emsp;
     </p>
 
-    <p class="par1"> 
-        <span class="span1">
-        &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;    
-        <i><u>Email:</u></i>&emsp;<br></span>
-        https://www.jesusg31.2013@gmail.com &emsp;<br>
-        https://www.linkedin.com/in/jesus-gomez-806332119/ &emsp;
-    </p>
+
 
     <p class="par9"> </p>
     <p class="par8"> </p>
