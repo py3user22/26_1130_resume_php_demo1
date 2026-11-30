@@ -6,7 +6,11 @@
         margin-top: 0; padding-top: 0;
       }
 
-.par1 {    color: darkblue;}
+.par1 {    
+    color: darkblue;
+    margin: 0 15px 3px 15px;
+
+}
 
 .par2 {    color: darkgreen;}
 
@@ -16,8 +20,8 @@
 
 h2 {    
     text-align: center;
-    text-decoration: underline;
     color: blue;
+    margin: 8px 15px 2px 15px;
     padding: 3px;
 }
 
