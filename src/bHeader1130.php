@@ -50,7 +50,7 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
 
         .par7 {    
             border: 2px solid lime;
-            width: 35%;
+            
             margin: 0;
         }        
 
@@ -136,7 +136,58 @@ $logo2 = "Go&phmmat;&varepsilon;&zacute;";
 
     <p class="par9">&emsp;<i>Certifications</i>&emsp; </p>
     <p class="par8"> </p>
-    <p class="par7"> </p>       
+    <p class="par7"> </p>
+    <p class="par7"> 
+
+        &emsp;&emsp;<i>Cybersecurity</i>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+        <i>IT Support:</i>&emsp;&emsp; <br>
+
+        &emsp;COMPTIA Security +&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;   <br>
+        
+        &emsp;Google Cybersecurity &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Google IT Automation with Python <br>
+        
+        &emsp;Microsoft Cybersecurity Analyst &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- Microsoft IT Support Specialist <br>
+
+        &emsp;IBM Cybersecurity Analyst Professional &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- 
+        IBM Information Technology & Cloud Fundamentals
+        <br>
+        
+        &emsp;IBM and ISC<sup>2</sup> Cybersecurity Specialist Professional &emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - IBM IT Support Professional <br>  
+        
+        &emsp;ISC<sup>2</sup> Systems Security Certified Practitioner &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; - Linux & Private Cloud Administration  <br>          
+        
+        &emsp;Cisco Cybersecurity Operations Fundamentals&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;    <br>
+        
+        &emsp;Juniper Networks Security Fundamentals &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;    <br>
+        
+        &emsp;Palo Alto Networks Cybersecurity  &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;    <br><br>
+        
+        &emsp;&emsp;<i>AI | Cloud Computing:</i>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+        <i>Programming:</i>&emsp;&emsp; <br>
+        &emsp; Cisco SPCNI v1&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; 
+        - Meta Web Development Fundamentals        
+        <br>
+        
+        &emsp; Cisco DCAIAA&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+        - Data Science Fundamentals with Python & SQL <br>
+        
+        &emsp; Cisco DCAIE v1&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- IBM Mainframe Developer  <br>
+        
+        &emsp; Cisco DCFNDU&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;- IBM z/OS Mainframe Practitioner Professional  <br>        
+        
+        &emsp; Google &rarr; Networking in Google Cloud <br>
+        
+        &emsp; Google &rarr; Security in Google Cloud <br>        
+        
+        &emsp; Google &rarr; Architecting with Google Kubernetes Engine <br>
+        
+        &emsp; Microsoft &rarr; Azure Fundamentals<br>
+
+
+
+
+    </p>
+
 
 
     <br><br><br><br>
